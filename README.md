@@ -1,57 +1,195 @@
-![Vaibhav Singh • Full-stack development and AI engineering](assets/vaibhav.png)
+<div align="center">
 
-[Portfolio](https://vaibhav04.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vaibhav-singh-a70a14360/) · [Email](mailto:hello.vaibhav04@gmail.com) · [LeetCode](https://leetcode.com/u/wd31khli0j/) · [X](https://x.com/cr7_x30899) · [Instagram](https://www.instagram.com/devinmotion2026/)
+# Vaibhav Singh
 
-I’m a second-year BCA student at the University of Lucknow, India, graduating in **2028**. I build tools that help developers understand unfamiliar code and work together. Right now, I’m building **Converge**, a shared IDE where teammates can edit code and talk through changes in real time.
+### Full-Stack Developer · AI Engineering Enthusiast
 
-**Open to full-stack and backend internships.** Reach me at [hello.vaibhav04@gmail.com](mailto:hello.vaibhav04@gmail.com).
+Building web applications, backend systems and AI-powered developer tools.
 
-## Selected projects
+**Lucknow, India &nbsp; • &nbsp; BCA 2025–2028 &nbsp; • &nbsp; Open to Internships**
 
-### GitScope AI · [Code](https://github.com/VaibhavXhub/gitscope-groq) · [Demo](https://gitscope-groq.vercel.app/)
+<br>
 
-When I open an unfamiliar repository, I want to know where to start. For HACK4GOOD, I proposed a Chrome extension that turns GitHub data into a project summary, a tech stack breakdown and a Mermaid architecture diagram. I worked on the React interface and integrated LangChain and Groq into the Python backend.
+[![Portfolio](https://img.shields.io/badge/Portfolio-151515?style=for-the-badge&logo=vercel&logoColor=white)](https://vaibhav04.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vaibhav-singh-a70a14360)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello.vaibhav04@gmail.com)
+[![X](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/cr7_x30899)
+[![LeetCode](https://img.shields.io/badge/LeetCode-181818?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/wd31khli0j/)
 
-[Analysis workflow](https://github.com/VaibhavXhub/gitscope-groq/blob/main/backend/agents/graph.py) · [Extension side panel](https://github.com/VaibhavXhub/gitscope-groq/blob/main/extension/sidepanel.js)
+</div>
 
-### Converge IDE · [Open editor](https://converge.vaibhavsingh8b.workers.dev/)
+<br>
 
-I’m building a collaborative editor for groups of up to four. The goal is to let teammates edit the same file, discuss a change in chat and join a call without leaving the workspace.
+## About Me
 
-### DarkTrace · [Code](https://github.com/VaibhavXhub/sih_2026Project) · [Demo](https://sih-2026-project-ten.vercel.app/)
+I'm Vaibhav Singh, a Computer Applications undergraduate at the University of Lucknow, with a strong interest in Full-Stack Development, Backend Engineering and Artificial Intelligence.
 
-I built the React and TypeScript dashboard for Team Zortex’s Smart India Hackathon prototype. An interactive graph, event timeline and evidence panel let reviewers trace connections between records. Our team cleared the 2026 internal round.
+My approach to learning is project-driven. I enjoy understanding how software works beneath the surface, designing applications from scratch and turning ideas into functional products.
 
-[Relationship graph](https://github.com/VaibhavXhub/sih_2026Project/blob/main/src/components/RelationshipGraph.tsx) · [Investigation view](https://github.com/VaibhavXhub/sih_2026Project/blob/main/src/pages/Investigation.tsx)
+I've worked on projects ranging from responsive web platforms and RESTful APIs to collaborative coding environments and AI-powered developer tools. Hackathons and real-world projects have also given me experience working in teams, solving problems under deadlines and contributing across development and design.
 
-## Experience and recognition
+- **Currently Building** — [Converge IDE](https://converge.vaibhavsingh8b.workers.dev/)
+- **Currently Learning** — Backend Engineering, DSA and System Design
+- **Exploring** — Agentic AI, LLMs and Cloud Infrastructure
+- **Interested In** — Full-Stack Development and AI Engineering
+- **Available For** — Internships, collaborations and open-source contributions
 
-- **Program Wala** · I built the website for an Indian wedding marketplace, worked with vendors and created 250+ social posts and reels.
-- **CodeBlitz 2.0** · My team, KarmaChain, won first place in the Vakh integration track. I designed the frontend and prepared our pitch deck.
+<br>
 
-## Tools I use
+## Technology Stack
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
-| Backend | Node.js, Express, MongoDB, Python, FastAPI |
-| AI applications | LangChain, LangGraph, Groq, GitHub REST API |
-| Algorithms and problem solving | C++, Java |
+#### Programming Languages
 
-## Repository languages
+<img src="https://skillicons.dev/icons?i=cpp,java,js,ts,python&theme=dark" />
 
-<!-- languages:start -->
+#### Frontend Development
 
-| Language | Share of code |
-| --- | ---: |
-| HTML | 42.06% |
-| CSS | 20.55% |
-| TypeScript | 17.86% |
-| JavaScript | 14.62% |
-| Python | 3.58% |
-| C | 1.28% |
-| C++ | 0.05% |
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite&theme=dark" />
 
-GitHub language bytes across 12 public repositories with detected code as of 2026-12-13. Excludes forks and this profile. Percentages describe repository contents, including team code, and don’t measure proficiency.
+#### Backend & Databases
 
-<!-- languages:end -->
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,fastapi,firebase&theme=dark" />
+
+#### Artificial Intelligence
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-121212?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM_APIs-242424?style=for-the-badge)
+
+#### Development & Design Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify&theme=dark" />
+
+#### Currently Exploring
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,nginx,aws&theme=dark" />
+
+<br>
+
+## Featured Projects
+
+### GitScope AI
+
+An agentic AI-powered Chrome extension that helps developers understand unfamiliar GitHub repositories through automated analysis, architecture diagrams and intelligent summaries.
+
+Built during HACK4GOOD, the project combines GitHub repository data with multi-agent AI workflows.
+
+`React` `Python` `FastAPI` `LangChain` `LangGraph` `Groq` `GitHub API`
+
+[View Repository ↗](https://github.com/VaibhavXhub/gitscope-groq) &nbsp; · &nbsp; [Live Demo ↗](https://gitscope-groq.vercel.app/)
+
+---
+
+### Converge IDE
+
+A real-time collaborative coding environment designed for developers to write, discuss and share code within a common workspace.
+
+Currently developing collaborative editing, shared coding sessions and integrated communication features.
+
+`React` `TypeScript` `Node.js` `Express.js` `Tailwind CSS`
+
+[Live Project ↗](https://converge.vaibhavsingh8b.workers.dev/)
+
+---
+
+### DarkTrace
+
+An interactive investigation dashboard developed for Smart India Hackathon 2026 with Team Zortex.
+
+Contributed to frontend development, relationship graphs, investigation timelines and evidence visualisation.
+
+`React` `TypeScript` `Tailwind CSS` `Vite`
+
+[View Repository ↗](https://github.com/VaibhavXhub/sih_2026Project) &nbsp; · &nbsp; [Live Demo ↗](https://sih-2026-project-ten.vercel.app/)
+
+---
+
+### Social Media Backend API
+
+A RESTful backend application implementing core social media features with a modular architecture.
+
+Implemented user authentication, password hashing, image uploads, post management, likes, comments and nested replies.
+
+`Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Multer`
+
+<br>
+
+## Achievements & Hackathons
+
+| Event | Achievement |
+|:---|:---|
+| **CodeBlitz 2.0** | First Prize in the Vakh Integration Track — Team KarmaChain |
+| **Smart India Hackathon 2026** | Cleared the internal selection round — Team Zortex |
+| **HACK4GOOD** | Developed GitScope AI, an agentic AI Chrome extension |
+| **Beyond Sigma** | Participated in debugging battles, replication challenges and collaborative development events |
+
+<br>
+
+## Professional Experience
+
+### Program Wala
+
+**Social Media Manager · Graphic Designer · Reel Editor**
+
+*February 2025 – Present*
+
+- Developed the website for an Indian wedding marketplace.
+- Created and managed over 250 social media posts and reels.
+- Contributed to vendor outreach and digital brand development.
+- Worked across web development, graphic design and content strategy.
+
+<br>
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VaibhavXhub&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3DDC97&icon_color=3DDC97&text_color=E6EDF3&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaibhavXhub&layout=compact&hide_border=true&bg_color=0D1117&title_color=3DDC97&text_color=E6EDF3&langs_count=8" />
+
+<br><br>
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=VaibhavXhub&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3DDC97&fire=3DDC97&currStreakLabel=3DDC97" />
+
+</div>
+
+<br>
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VaibhavXhub&bg_color=0D1117&color=3DDC97&line=3DDC97&point=FFFFFF&area=true&area_color=3DDC97&hide_border=true&hide_title=true" />
+
+</div>
+
+<br>
+
+## Education
+
+**Bachelor of Computer Applications (BCA)**  
+University of Lucknow, Uttar Pradesh  
+2025 – 2028
+
+**Beyond Sigma**  
+Full-Stack Development and Software Engineering Programme  
+Not Your College × Sheryians
+
+<br>
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+I'm open to internship opportunities, collaborative projects and conversations around software engineering and artificial intelligence.
+
+[Portfolio](https://vaibhav04.vercel.app) &nbsp; • &nbsp;
+[LinkedIn](https://linkedin.com/in/vaibhav-singh-a70a14360) &nbsp; • &nbsp;
+[Instagram](https://instagram.com/devinmotion2026) &nbsp; • &nbsp;
+[Email](mailto:hello.vaibhav04@gmail.com)
+
+</div>
