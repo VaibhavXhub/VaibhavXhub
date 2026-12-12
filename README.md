@@ -1,36 +1,57 @@
+![Vaibhav Singh • Full-stack development and AI engineering](assets/vaibhav.png)
 
-<h1 align="center">Hi 👋, I'm Vaibhav Singh</h1>
-<h3 align="center">I’m a BCA student at Lucknow University(lucknow,Uttar Pradesh), currently building my foundation in software development with a focus on Full-Stack Development and AI Engineering. My approach to learning is strongly project-driven. I enjoy taking an idea, understanding the problem behind it, and turning it into a functional product. Over time, I’ve worked with technologies including Java, JavaScript, TypeScript, React, Node.js, MongoDB, Tailwind CSS, and modern development tools, while also exploring AI technologies such as LangChain, LangGraph, LLM APIs, and FastAPI. I’ve worked on projects ranging from web platforms and interactive frontend experiences to AI-powered applications. One of my notable projects is GitScope AI, an agentic AI Chrome extension built during HACK4GOOD that combines GitHub data with AI to provide intelligent insights. I’ve also worked on real-world web projects and have experience contributing beyond development through graphic design, social media management, and content creation. I’m particularly interested in the intersection of software engineering and AI—building applications that are not only technically sound but also useful in real-world situations. Hackathons, development challenges, and collaborative projects have helped me develop a practical mindset around problem-solving, learning quickly, and working as part of a team. Currently, I’m strengthening my fundamentals in DSA, backend development, system design, and AI while continuously building and experimenting with new ideas. I use this profile to document the projects I build, the things I learn, and the lessons I pick up along the way. Always open to connecting with developers, builders, students, and people working on interesting problems.</h3>
+[Portfolio](https://vaibhav04.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vaibhav-singh-a70a14360/) · [Email](mailto:hello.vaibhav04@gmail.com) · [LeetCode](https://leetcode.com/u/wd31khli0j/) · [X](https://x.com/cr7_x30899) · [Instagram](https://www.instagram.com/devinmotion2026/)
 
-<p align="left"> <a href="https://twitter.com/cr7_x30899" target="blank"><img src="https://img.shields.io/twitter/follow/cr7_x30899?logo=twitter&style=for-the-badge" alt="cr7_x30899" /></a> </p>
+I’m a second-year BCA student at the University of Lucknow, India, graduating in **2028**. I build tools that help developers understand unfamiliar code and work together. Right now, I’m building **Converge**, a shared IDE where teammates can edit code and talk through changes in real time.
 
-- 🔭 I’m currently working on [Converge IDE](https://converge.vaibhavsingh8b.workers.dev/)
+**Open to full-stack and backend internships.** Reach me at [hello.vaibhav04@gmail.com](mailto:hello.vaibhav04@gmail.com).
 
-- 🌱 I’m currently learning **Full stack web development along with artificial intelligence**
+## Selected projects
 
-- 👯 I’m looking to collaborate on **full stack projects internships**
+### GitScope AI · [Code](https://github.com/VaibhavXhub/gitscope-groq) · [Demo](https://gitscope-groq.vercel.app/)
 
-- 👨‍💻 All of my projects are available at [vaibhav04.vercel.app](vaibhav04.vercel.app)
+When I open an unfamiliar repository, I want to know where to start. For HACK4GOOD, I proposed a Chrome extension that turns GitHub data into a project summary, a tech stack breakdown and a Mermaid architecture diagram. I worked on the React interface and integrated LangChain and Groq into the Python backend.
 
-- 💬 Ask me about **react , c++ , javascript , web development , java**
+[Analysis workflow](https://github.com/VaibhavXhub/gitscope-groq/blob/main/backend/agents/graph.py) · [Extension side panel](https://github.com/VaibhavXhub/gitscope-groq/blob/main/extension/sidepanel.js)
 
-- 📫 How to reach me **hello.vaibhav04@gmail.com**
+### Converge IDE · [Open editor](https://converge.vaibhavsingh8b.workers.dev/)
 
-- 📄 Know about my experiences [available on the website (vaibhav04.vercel.app)](available on the website (vaibhav04.vercel.app))
+I’m building a collaborative editor for groups of up to four. The goal is to let teammates edit the same file, discuss a change in chat and join a call without leaving the workspace.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/cr7_x30899" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="cr7_x30899" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/vaibhav-singh-a70a14360" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vaibhav-singh-a70a14360" height="30" width="40" /></a>
-<a href="https://instagram.com/devinmotion2026" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="devinmotion2026" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/wd31khli0j" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="wd31khli0j" height="30" width="40" /></a>
-</p>
+### DarkTrace · [Code](https://github.com/VaibhavXhub/sih_2026Project) · [Demo](https://sih-2026-project-ten.vercel.app/)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+I built the React and TypeScript dashboard for Team Zortex’s Smart India Hackathon prototype. An interactive graph, event timeline and evidence panel let reviewers trace connections between records. Our team cleared the 2026 internal round.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vaibhavxhub&show_icons=true&locale=en&layout=compact" alt="vaibhavxhub" /></p>
+[Relationship graph](https://github.com/VaibhavXhub/sih_2026Project/blob/main/src/components/RelationshipGraph.tsx) · [Investigation view](https://github.com/VaibhavXhub/sih_2026Project/blob/main/src/pages/Investigation.tsx)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vaibhavxhub&show_icons=true&locale=en" alt="vaibhavxhub" /></p>
+## Experience and recognition
 
-<p><img align="center" src="https://github-readme-streak-st
+- **Program Wala** · I built the website for an Indian wedding marketplace, worked with vendors and created 250+ social posts and reels.
+- **CodeBlitz 2.0** · My team, KarmaChain, won first place in the Vakh integration track. I designed the frontend and prepared our pitch deck.
+
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
+| Backend | Node.js, Express, MongoDB, Python, FastAPI |
+| AI applications | LangChain, LangGraph, Groq, GitHub REST API |
+| Algorithms and problem solving | C++, Java |
+
+## Repository languages
+
+<!-- languages:start -->
+
+| Language | Share of code |
+| --- | ---: |
+| HTML | 42.06% |
+| CSS | 20.55% |
+| TypeScript | 17.86% |
+| JavaScript | 14.62% |
+| Python | 3.58% |
+| C | 1.28% |
+| C++ | 0.05% |
+
+GitHub language bytes across 12 public repositories with detected code as of 2026-12-13. Excludes forks and this profile. Percentages describe repository contents, including team code, and don’t measure proficiency.
+
+<!-- languages:end -->
